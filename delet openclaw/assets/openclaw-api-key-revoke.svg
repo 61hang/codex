@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">API 密钥吊销图</title>
+  <desc id="desc">卸载 OpenClaw 后需在模型平台吊销相关 API Key，防止账户继续计费。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#0b1320"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <circle cx="220" cy="130" r="210" fill="#4fb3ff" opacity="0.15"/>
+  <circle cx="1450" cy="800" r="250" fill="#00d4ff" opacity="0.08"/>
+
+  <text x="88" y="110" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="700" fill="#f5fbff">
+    卸载后最后一步：吊销 API Key
+  </text>
+  <text x="90" y="156" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="24" fill="#cae9ff">
+    程序删掉不等于权限失效，密钥不吊销仍可能继续扣费
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="220" width="450" height="520" rx="22" fill="url(#panel)" stroke="#89d4ff" stroke-opacity="0.7"/>
+    <text x="125" y="286" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="36" font-weight="700" fill="#ffffff">OpenAI</text>
+    <text x="125" y="336" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">1) 登录平台控制台</text>
+    <text x="125" y="372" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">2) 进入 API keys</text>
+    <text x="125" y="408" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">3) 删除 OpenClaw 相关 key</text>
+    <text x="125" y="458" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#b8d7ef">https://platform.openai.com/api-keys</text>
+    <rect x="125" y="500" width="370" height="190" rx="14" fill="#0e2439" fill-opacity="0.55" stroke="#6cc3ff" stroke-opacity="0.5"/>
+    <text x="145" y="548" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="24" fill="#f6fcff">核验点</text>
+    <text x="145" y="586" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="#d1ebff">该 key 无法再发起请求</text>
+    <text x="145" y="620" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="#d1ebff">计费面板无新调用</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="575" y="220" width="450" height="520" rx="22" fill="url(#panel)" stroke="#89d4ff" stroke-opacity="0.7"/>
+    <text x="610" y="286" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="36" font-weight="700" fill="#ffffff">Anthropic</text>
+    <text x="610" y="336" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">1) 登录 Console</text>
+    <text x="610" y="372" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">2) Settings -> API Keys</text>
+    <text x="610" y="408" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">3) Revoke / Delete 对应 key</text>
+    <text x="610" y="458" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#b8d7ef">https://console.anthropic.com/settings/keys</text>
+    <rect x="610" y="500" width="370" height="190" rx="14" fill="#0e2439" fill-opacity="0.55" stroke="#6cc3ff" stroke-opacity="0.5"/>
+    <text x="630" y="548" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="24" fill="#f6fcff">核验点</text>
+    <text x="630" y="586" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="#d1ebff">模型请求返回认证失败</text>
+    <text x="630" y="620" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="#d1ebff">不再出现在活跃 key 列表</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1060" y="220" width="450" height="520" rx="22" fill="url(#panel)" stroke="#89d4ff" stroke-opacity="0.7"/>
+    <text x="1095" y="286" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="36" font-weight="700" fill="#ffffff">DeepSeek</text>
+    <text x="1095" y="336" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">1) 登录平台</text>
+    <text x="1095" y="372" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">2) 打开 API Keys 页面</text>
+    <text x="1095" y="408" font-family="'JetBrains Mono','Cascadia Mono',monospace" font-size="20" fill="#dbf0ff">3) 删除旧 key 并重新生成</text>
+    <text x="1095" y="458" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#b8d7ef">https://platform.deepseek.com/api_keys</text>
+    <rect x="1095" y="500" width="370" height="190" rx="14" fill="#0e2439" fill-opacity="0.55" stroke="#6cc3ff" stroke-opacity="0.5"/>
+    <text x="1115" y="548" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="24" fill="#f6fcff">核验点</text>
+    <text x="1115" y="586" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="#d1ebff">旧 key 立即失效</text>
+    <text x="1115" y="620" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" fill="#d1ebff">新 key 单独管理与标记用途</text>
+  </g>
+
+  <text x="88" y="835" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="22" fill="#d5ebff">
+    建议：卸载当天就吊销，避免“忘记关阀门”导致后续异常扣费
+  </text>
+</svg>
